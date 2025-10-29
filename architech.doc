@@ -1,0 +1,46 @@
+hostel_management/
+│── backend/
+│   ├── main.py                  # FastAPI entry point
+│   ├── database.py              # Database connection setup
+│   ├── models.py                # SQLAlchemy models (hostel_owners, residents, fees, payments)
+│   ├── schemas.py               # Pydantic models for validation
+│   ├── routes/
+│   │   ├── auth.py              # Registration & Login APIs
+│   │   ├── residents.py         # Resident management APIs (add, view, search)
+│   │   ├── hostel_rooms.py      # Room management APIs (add, view, search)
+│   │   ├── business.py          # 🔥 New Business APIs (Payments, Dues, Revenue Reports)
+│   ├── utils/
+│   │   ├── rui_generator.py     # Resident Unique Id generator API
+│   │   ├── payment_utils.py     # 🔥 New - Functions to calculate due amounts & track payments
+│   ├── security.py              # Password hashing & authentication
+│   ├── routes.py
+│   ├── config.py                # Database config & environment variables
+│   ├── requirements.txt         # Required dependencies
+│
+frontend/
+├── index.html             # Login/Register page
+├── dashboard.html         # Main dashboard after login
+├── residents.html         # Add/View/Search Residents
+├── rooms.html             # Add/View/Search Rooms
+├── dues.html              # View dues, pending dues
+├── payments.html          # Add/View/Filter payments
+├── insights.html          # Business insights (later)
+├── static/
+│   ├── css/
+│   │   └── styles.css     # Global styles
+│   ├── js/
+│   │   ├── auth.js        # Login/Register logic
+│   │   ├── dashboard.js   # Dashboard UI logic
+│   │   ├── residents.js   # Resident form + table logic
+│   │   ├── rooms.js       # Room form + table logic
+│   │   ├── dues.js        # Dues listing logic
+│   │   ├── payments.js    # Payment UI interactions
+│   │   ├── insights.js    # (Future) charts/metrics
+│   ├── images/
+│
+│── docker/                      # (Optional) Deployment setup
+│   ├── Dockerfile
+│   ├── docker-compose.yml
+│
+│── README.md                    # Project documentation
+

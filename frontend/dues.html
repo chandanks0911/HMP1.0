@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resident Dues</title>
+  <link rel="stylesheet" href="static/css/dues.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Resident Dues Management</h2>
+
+    <form id="searchForm">
+      <input type="text" id="searchRui" placeholder="Enter RUI to search" />
+      <button type="submit">Search</button>
+    </form>
+
+    <table id="duesTable">
+      <thead>
+        <tr>
+          <th>RUI</th>
+          <th>Due Amount</th>
+          <th>Last Paid Date</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Rows will be populated dynamically -->
+      </tbody>
+    </table>
+  </div>
+
+  <script src="static/js/dues.js"></script>
+</body>
+</html>

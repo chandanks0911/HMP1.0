@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resident Management</title>
+  <link rel="stylesheet" href="static/css/residents.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Resident Management</h1>
+
+    <div class="form-section">
+      <h2>Add / Edit Resident</h2>
+      <form id="resident-form">
+        <input type="hidden" id="edit-rui" />
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="text" id="room_no" placeholder="Room No" required>
+        <input type="text" id="aadhar" placeholder="Aadhar No" required>
+        <input type="date" id="doj" required>
+        <button type="submit">Submit</button>
+        <button type="button" id="cancel-edit" class="hidden">Cancel</button>
+      </form>
+    </div>
+
+    <div class="search-section">
+      <input type="text" id="search-input" placeholder="Search by name or room no...">
+      <button onclick="searchResidents()">Search</button>
+    </div>
+
+    <div class="list-section">
+      <h2>All Residents</h2>
+      <table id="residents-table">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Room No</th>
+            <th>Aadhar</th>
+            <th>Date of Join</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="static/js/residents.js"></script>
+</body>
+</html>

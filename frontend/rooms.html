@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Room Management</title>
+    <link rel="stylesheet" href="static/css/room_styles.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Room Management</h1>
+
+        <!-- Add Room Form -->
+        <form id="addRoomForm">
+            <input type="text" id="roomNo" placeholder="Room Number" required />
+            <input type="number" id="bedCapacity" placeholder="Bed Capacity" required />
+            <textarea id="description" placeholder="Room Description"></textarea>
+            <button type="submit">Add Room</button>
+        </form>
+
+        <!-- Search -->
+        <input type="text" id="searchRoomNo" placeholder="Search by Room No" />
+        <button onclick="searchRoom()">Search</button>
+        <button onclick="loadAllRooms()">Reset</button>
+
+        <!-- Filter Available Rooms -->
+        <button onclick="filterAvailableRooms()">Show Available Rooms</button>
+
+        <!-- Room Table -->
+        <table id="roomsTable">
+            <thead>
+                <tr>
+                    <th>Room No</th>
+                    <th>Capacity</th>
+                    <th>Description</th>
+                    <th>Occupied</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <script src="static/js/room_script.js"></script>
+</body>
+</html>

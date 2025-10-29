@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hostel Dashboard</title>
+  <link rel="stylesheet" href="static/css/dashboard.css" />
+</head>
+<body>
+  <header>
+    <h1>Hostel Management Dashboard</h1>
+    <button id="logoutBtn">Logout</button>
+  </header>
+
+  <main class="grid">
+    <div class="card" onclick="goTo('residents.html')">
+      <h2>Resident Management</h2>
+      <p>View, add, and manage residents</p>
+    </div>
+
+    <div class="card" onclick="goTo('rooms.html')">
+      <h2>Room Management</h2>
+      <p>Manage room availability and capacity</p>
+    </div>
+
+    <div class="card" onclick="goTo('dues.html')">
+      <h2>Dues Management</h2>
+      <p>Track and update dues</p>
+    </div>
+
+    <div class="card" onclick="goTo('payments.html')">
+      <h2>Payment Management</h2>
+      <p>Record and view payments</p>
+    </div>
+
+    <div class="card" onclick="goTo('insights.html')">
+      <h2>Business Insights</h2>
+      <p>Get monthly financial summaries</p>
+    </div>
+  </main>
+
+  <script src="static/js/dashboard.js"></script>
+</body>
+</html>

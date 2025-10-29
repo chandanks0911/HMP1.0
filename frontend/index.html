@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hostel Management</title>
+  <link rel="stylesheet" href="static/css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="form-container">
+    <h2 id="form-title">Register</h2>
+    <form id="auth-form">
+      <div id="register-fields">
+        <input type="text" id="hostel_name" placeholder="Hostel Name"/>
+      </div>
+      <input type="tel" id="phone" pattern="[0-9]{10}" placeholder="Phone Number" required autocomplete="off" />
+      <input type="password" id="password" placeholder="Password" required autocomplete="off" />
+      <div id="confirm-pass-field">
+        <input type="password" id="confirm_password" placeholder="Confirm Password" required autocomplete="off" />
+      </div>
+      <button type="submit">Submit</button>
+    </form>
+    <div id="message-box"></div>
+    <p id="toggle-form">Already have an account? <a href="#">Login</a></p>
+    <div id="form-message"></div>
+  </div>
+
+  <script src="static/js/auth.js"></script>
+</body>
+</html>
+

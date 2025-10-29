@@ -1,0 +1,134 @@
+/* styles/rooms.css */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  }
+  
+  h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+  }
+  
+  form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: space-between;
+    margin-bottom: 30px;
+  }
+  
+  input[type="text"], input[type="number"] {
+    flex: 1 1 48%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    transition: border-color 0.3s ease;
+  }
+  
+  input[type="text"]:focus, input[type="number"]:focus {
+    border-color: #007BFF;
+    outline: none;
+  }
+  
+  button[type="submit"], .action-button {
+    background-color: #007BFF;
+    color: #fff;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  button[type="submit"]:hover, .action-button:hover {
+    background-color: #0056b3;
+  }
+  
+  #roomsTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  }
+  
+  #roomsTable th,
+  #roomsTable td {
+    border: 1px solid #e0e0e0;
+    padding: 12px;
+    text-align: left;
+  }
+  
+  #roomsTable th {
+    background-color: #f5f5f5;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 14px;
+  }
+  
+  #roomsTable tr:hover {
+    background-color: #f9f9f9;
+  }
+  
+  #roomsTable td button {
+    margin-right: 6px;
+    padding: 4px 8px;
+    font-size: 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+  }
+  
+  #roomsTable td button.edit-btn {
+    background-color: #4caf50;
+    color: white;
+  }
+  
+  #roomsTable td button.edit-btn:hover {
+    background-color: #388e3c;
+  }
+  
+  #roomsTable td button.delete-btn {
+    background-color: #f44336;
+    color: white;
+  }
+  
+  #roomsTable td button.delete-btn:hover {
+    background-color: #d32f2f;
+  }
+  
+  button:active {
+    transform: scale(0.98);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2) inset;
+  }
+  
+  button.editing {
+    background-color: #ff9800 !important;
+    color: white;
+  }
+  
+  input.inline-edit {
+    border: 1px dashed #007BFF;
+    background-color: #f0f8ff;
+    padding: 6px;
+    font-size: 14px;
+    width: 90%;
+    border-radius: 4px;
+  }
+  

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payment Management</title>
+  <link rel="stylesheet" href="static/css/payments.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Payment Management</h1>
+
+    <div class="search-section">
+      <input type="text" id="searchInput" placeholder="Enter RUI to search" />
+      <button id="searchButton">Search</button>
+    </div>
+
+    <div class="filters">
+      <label for="startDate">Start Date:</label>
+      <input type="date" id="startDate" />
+
+      <label for="endDate">End Date:</label>
+      <input type="date" id="endDate" />
+
+      <button id="filterButton">Filter by Date</button>
+    </div>
+
+    <table id="paymentsTable">
+      <thead>
+        <tr>
+          <th>RUI</th>
+          <th>Amount Paid</th>
+          <th>Payment Date</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="pagination">
+      <button id="prevPage">Previous</button>
+      <span id="pageNumber">1</span>
+      <button id="nextPage">Next</button>
+    </div>
+  </div>
+
+  <script src="static/js/payments.js"></script>
+</body>
+</html>

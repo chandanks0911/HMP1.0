@@ -1,0 +1,120 @@
+/* General Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  body {
+    background: #f2f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  /* Form Container */
+  .form-container {
+    background: white;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+  }
+  
+  /* Form Title */
+  #form-title {
+    margin-bottom: 25px;
+    font-size: 24px;
+    font-weight: 600;
+    color: #2c3e50;
+  }
+  
+  /* Input Fields */
+  .form-container input[type="text"],
+  .form-container input[type="tel"],
+  .form-container input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+    transition: border 0.3s;
+  }
+  
+  .form-container input:focus {
+    border-color: #3498db;
+  }
+  
+  /* Submit Button */
+  .form-container button[type="submit"] {
+    background: #3498db;
+    color: white;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .form-container button[type="submit"]:hover {
+    background: #2980b9;
+  }
+  
+  /* Toggle Link */
+  #toggle-form {
+    margin-top: 20px;
+    font-size: 14px;
+  }
+  
+  #toggle-form a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  
+  #toggle-form a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Loader Spinner */
+  .loader {
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid #3498db;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    animation: spin 1s linear infinite;
+    margin: 15px auto;
+    display: none;
+  }
+  
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+  
+  /* Responsive */
+  @media screen and (max-width: 480px) {
+    .form-container {
+      padding: 25px 20px;
+    }
+  
+    #form-title {
+      font-size: 20px;
+    }
+  }
+  
+  #message-box {
+    text-align: center;
+    font-weight: 500;
+    margin-bottom: 10px;
+  }
+  
